@@ -7,7 +7,7 @@ Picked from the Nov 23 competition scan (YouTube Shorts from the last 6 months, 
 | Topic | Typical | Best | Status |
 |---|---|---|---|
 | How much does a goat cost? | 6.2K | 7.1M | (next) BLOCKED Nov 23: no primary source reachable |
-| How much does it cost to own a horse per month? | 6.6K | 2.5M | (next) |
+| How much does it cost to own a horse per month? | 6.6K | 2.5M | (next) BLOCKED Nov 28: extension sites unreachable from this environment |
 | How much do farmers actually make? | 5.0K | 4.3M | posted: p8coaFoyghQ, #33, live Nov 27 6 PM CT (ERS farm income forecast) |
 | Why are eggs so expensive? / price of eggs | 3.6K | 4.4M | posted: AMeLGMipCvc, #30, live Nov 25 6 PM CT ("Are Egg Prices Going Down?") |
 | How much does it cost to raise chickens? | 940 | 1.1M | (next) |
@@ -33,6 +33,13 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - ERS: farm-level wheat prices are higher this year because of decreased U.S. production (ERS Wheat Outlook); drought across wheat-producing areas reduced the 2026/27 crop and could complicate planting the 2027/28 crop.
 - Also: farm-level fresh vegetables +36.0% Oct vs Oct, forecast +26.6% in 2026; farm-level fruit forecast −2.6%.
 - posted: hJV4ymFOmSA, #34, live Nov 27 6 PM CT ("Why Are Wheat Prices Going Up?")
+
+### Fresh vegetables (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
+Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings (fetched Nov 28, 2026)
+- Farm-level fresh vegetables: **+40.0% Sept→Oct 2026**; **+36.0% Oct 2026 vs Oct 2025**; forecast **+26.6% in 2026** (interval 21.0–34.0).
+- ERS: "Farm-level vegetable prices, like farm-level fruit prices, can undergo large swings based on weather, production, seasonality, and other factors." (general statement, not a stated cause of this year's rise)
+- Retail fresh vegetables: **+2.2% Sept→Oct 2026**; forecast **+6.5% in 2026** (interval 5.9–7.1). (The page's year-over-year retail line reads "5.0 percent higher in October 2026 than in September 2025"; that mismatch makes it unusable, so it is not used.)
+- posted: 1y2MBTq10D8, #36, live Nov 28 6 PM CT ("Why Are Vegetable Prices Going Up?")
 
 ### Dairy / milk (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
 Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings

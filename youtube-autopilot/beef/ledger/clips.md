@@ -25,3 +25,8 @@
 - cow wiggling tail, 10 s: https://videos.pexels.com/video-files/5914731/5914731-hd_1080_1920_30fps.mp4 (Stanislav Gaberov)
 - curly calf in barn, 8 s: https://videos.pexels.com/video-files/36592727/15514631_1080_1920_60fps.mp4 (Naveed Roy)
 - young cow farmyard, 5 s: https://videos.pexels.com/video-files/36668440/15544991_1080_1920_60fps.mp4 (Farm Animals)
+- carrot harvest, field: https://videos.pexels.com/video-files/10041361/10041361-hd_1080_1920_24fps.mp4 (Los Muertos Crew, 12 s)
+- farmer in green veg field: https://videos.pexels.com/video-files/35036259/14841773_1080_1920_30fps.mp4 (Panya Niyomtham, 22 s)
+- tomatoes sorted at market: https://videos.pexels.com/video-files/31331231/13373042_1080_1920_25fps.mp4 (Ahimsa - OM, 14 s)
+- roadside produce stall: https://videos.pexels.com/video-files/39044674/16614686_1080_1920_60fps.mp4 (Ebahir, 12 s)
+- supermarket veg shelf: https://videos.pexels.com/video-files/8801819/8801819-hd_1080_1920_24fps.mp4 (Mike Jones, 10 s)
