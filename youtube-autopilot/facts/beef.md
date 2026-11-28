@@ -106,6 +106,19 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - Wholesale beef: +0.7% Sept→Oct; +6.0% vs Oct 2025; forecast +8.9% in 2026 (6.3–12.0).
 - Pork: forecast +0.9% in 2026. Poultry +1.2%. Food at home +2.4% (2026).
 
+## High Plains cattle feeding simulator (USDA ERS, Livestock & Meat Domestic Data, page updated 10/27/2026)
+Source: https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data ("High Plains cattle feeding simulator" xlsx, sheet Current; ERS calculations from NASS/AMS data). Fetched Nov 28, 2026.
+Steer bought Jun 2026 → marketed Oct 2026 (Oct is a current-month estimate), $ per head:
+- 750-lb feeder steer: **$2,830.88** (88.2% of total)
+- Feed, handling and management charge: $240.51
+- Interest on feeder and ½ feed: $109.34 (annual rate 7.41%)
+- Death loss (1% of purchase): $28.31
+- **Total expenses: $3,209.03** (Sept 2026 marketing: $3,251.79; Oct 2025: $2,762.70, so +16.2% y/y)
+- Selling price required to cover all costs: **$283.89/cwt** (feed + feeder only: $271.71). The simulator's own selling price and net margin are NA for 2026, so don't state a 2026 profit or loss from this sheet.
+- Cost per 100 lb of gain: total $99.42; feed $63.23.
+- Choice feeder steers 750–800 lb, OKC: $376.05/cwt (Oct 2026) vs $310.47 (Oct 2025).
+- Older ERS "estimated returns" sheet (last updated Mar 31, 2026): High Plains feedlot net margin −$27.17/cwt in Mar 2026 (break-even $262.67, selling $235.50). It's stale; only use it with its date.
+
 ## NEXT UP (reprioritized Nov 10 from vidIQ outlier research, consumer price-shock first)
 Titles: a dollar amount or a curiosity gap, phrased as a question, plus 1–2 emojis (the pattern of 500K–1.8M-view beef Shorts).
 A. ~~How much is a 1,450-lb steer worth right now? 💰~~ (posted: rgJyYDVl-HM, #7) / hook: "This steer is worth about three thousand two hundred dollars." (Nebraska fed steers $221.67/cwt × 1,451 lb avg FI live weight, Sept 2026 ≈ $3,216)
@@ -133,6 +146,7 @@ V. ~~How Much Is Sirloin Steak Per Pound? 🥩~~ (posted: 2E_G7ZjckXA, #27, live
 W. ~~Is Beef Getting Cheaper?~~ (posted: EVleM7iVnJ4, #28, live Nov 24 6 PM CT; Part 2 of 84PS0sa8N8s) / Choice retail value 1,022.9¢ (Aug 2026) → 994.4¢ (Sept), −2.8% in a month, but +6.0% vs the 2025 average 938.0¢; all-fresh 966.3 → 946.8¢ (−2.0%), vs 884.2¢ in 2025 (+7.1%); ground beef $6.923 → $6.792. All on this sheet; no cause sourced, so don't state one.
 X. ~~How Much of Your Beef Dollar Goes to the Rancher?~~ (posted: q-w8JcM7xU8, #29, live Nov 25 6 PM CT; Part 2 of 81Krq1ddTrA) / farmers' share 49.3% (Sept 2026) vs 49.4% (Aug) and 53.5% (2025); wholesale-to-retail 43.5%, packer 7.1%; net farm value 490.7¢ of a 994.4¢ retail lb. Refresh of 81Krq1ddTrA (9 views). All on this sheet.
 Y. ~~Will Beef Prices Keep Going Up?~~ (posted: ovvv4-cBdzM, #31, live Nov 26 6 PM CT; Part 3 of the beef price series) / ERS FPO: retail beef forecast +9.0% in 2026, beef production below year-ago; but cattle prices down 5 straight months, −8.3% vs Oct 2025. State only ERS's own reasons.
+Z. ~~How Much Does It Cost to Finish a Steer?~~ (posted: 8NsnyWLv2-I, #35, live Nov 28 6 PM CT; ERS High Plains feedlot simulator)
 R. ~~How Much Do Ranchers Actually Make?~~ (posted: kvIvzM2FGN8, #22, live Nov 16 6 PM CT; 98 cows × $740.86 ≈ $72,600 over cash costs; ERS 2025 per cow: $1,417 value; $741 over cash costs; −$335 all-in; 2024 −$625)
 
 ## Original list (after NEXT UP)
