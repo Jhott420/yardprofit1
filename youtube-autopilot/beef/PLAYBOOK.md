@@ -90,3 +90,9 @@ About 10,000 views brought about 10 subscribers (about 1 per 1,000). Viewers get
 - **Nov 15:** Added the weekly long video (beef/weekly.js). Weekly #1 compiles Shorts #4–#18 (#1, #2, #3 and #7 skipped as duplicate topics).
 - **Nov 15:** All Shorts are scheduled to publish at 6:00 PM Central (upload.js publishAt). Production runs moved to 1:56 PM and 3:56 PM Central.
 - **Nov 13:** Moved to 35–45 s, search-question titles and 2 Shorts a day. Retitled Shorts #7–#14 as search questions (beef/retitle.js). Views check moved to Nov 17.
+
+## What the numbers say (views check, Nov 29)
+Live views by Nov 29. Analytics runs through Nov 26: 14K of 15K views came from the Shorts feed, and average view % was mostly 50–77%.
+- **Cattle "how much is / how much does" Shorts stay on top:** feeder calf worth 2,923 (11 subs), feed a cow per day 2,405, beef dollar to rancher 1,483, ground beef per lb 1,344, beef getting cheaper 1,249. Keep the 1:56 PM slot on cattle price/cost questions.
+- **Non-cattle food-price Shorts work when the number moves a lot:** wheat (+38.5%) 1,045, vegetables (+40% in a month) 974 within a day, milk 609. Eggs (22) and farmer income (28) stalled near zero, so a non-cattle topic needs a big, recent price jump in the hook.
+- **Long video #1** (5:11): 228 views, 37% average view. Long videos aren't drawing from the Shorts feed yet; keep them weekly but cheap.
