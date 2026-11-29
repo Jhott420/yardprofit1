@@ -30,3 +30,8 @@
 - tomatoes sorted at market: https://videos.pexels.com/video-files/31331231/13373042_1080_1920_25fps.mp4 (Ahimsa - OM, 14 s)
 - roadside produce stall: https://videos.pexels.com/video-files/39044674/16614686_1080_1920_60fps.mp4 (Ebahir, 12 s)
 - supermarket veg shelf: https://videos.pexels.com/video-files/8801819/8801819-hd_1080_1920_24fps.mp4 (Mike Jones, 10 s)
+- hen laying egg in nest box: https://videos.pexels.com/video-files/34880143/14778678_1080_1920_24fps.mp4 (Papy Nounn, 11 s)
+- eggs into tray: https://videos.pexels.com/video-files/6288839/6288839-hd_1080_1920_25fps.mp4 (Klaus Nielsen, 11 s)
+- free-range brown chickens: https://videos.pexels.com/video-files/39722040/16937374_1080_1920_50fps.mp4 (Sascha Weber, 12 s)
+- eggs in a row: https://videos.pexels.com/video-files/7033619/7033619-hd_1080_1920_25fps.mp4 (Tima Miroshnichenko, 12 s)
+- crate of eggs + chicken: https://videos.pexels.com/video-files/4911912/4911912-hd_1080_2048_25fps.mp4 (cottonbro, 23 s)
