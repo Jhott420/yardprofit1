@@ -132,6 +132,7 @@ G. ~~Why ranchers sell calves instead of keeping them 🤔~~ (posted as "Why a C
 H. ~~How Much Does a Cow Cost? 🐄~~ (posted: lIqTWbrZYoQ, #15) / price ladder, Sept 2026: 525-lb calf ≈ $2,069 (OKC $394.01/cwt); 775-lb feeder ≈ $2,695 (OKC $347.69); finished 1,451 lb ≈ $3,216 (Nebraska $221.67)
 I. ~~How Much Does It Cost to Raise a Cow?~~ (posted: yXqbUp0fi5I, #16) / all-in $1,752 vs cash operating $676, feed $436 ≈ $1.20/day (ERS cow-calf 2025)
 J. ~~How Much Is a Heifer Worth?~~ (posted: QsYhAo1KS2s, #17) / OKC Sept 2026: heifers 450–500 lb $381.35/cwt vs steers 500–550 lb $394.01
+Z2. How Much Does a Cow Weigh? (posted: ynFNy2qQu1o, #37, live Nov 29 6 PM CT) / FI avg 1,460 lb live → 894 lb carcass (61%), steers 976 lb, ÷2.40 ≈ 600 lb retail (all on this sheet)
 K. (next) How Much Hay Does a Cow Eat / Cost? / needs a sourced lb/day figure first (e.g., a university extension page) before use; hay $/ton is already on the sheet
 L. ~~How Much Beef Do You Get From a Cow?~~ (posted: _tVv1AWN6Xs, #18) / 1,451 lb ÷ 2.40 ≈ 605 lb retail × $9.944 (Choice retail value, Sept 2026) ≈ $6,000; steer ≈ $3,216 / 1,200 lb live → ~735 lb carcass → ~500 lb retail (ERS conversion factors, already on the sheet); with Sept 2026 retail ground beef $6.79/lb
 M. ~~How Much Is Steak Per Pound?~~ (posted: teHMbYCZe2k, #19, live Nov 15 6 PM CT) / BLS via ERS Sept 2026: sirloin $14.11, all steaks $12.69, round $9.84, chuck roast $9.19; ground beef $6.79
