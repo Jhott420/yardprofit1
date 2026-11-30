@@ -35,3 +35,6 @@
 - free-range brown chickens: https://videos.pexels.com/video-files/39722040/16937374_1080_1920_50fps.mp4 (Sascha Weber, 12 s)
 - eggs in a row: https://videos.pexels.com/video-files/7033619/7033619-hd_1080_1920_25fps.mp4 (Tima Miroshnichenko, 12 s)
 - crate of eggs + chicken: https://videos.pexels.com/video-files/4911912/4911912-hd_1080_2048_25fps.mp4 (cottonbro, 23 s)
+- raw chicken breasts: https://videos.pexels.com/video-files/5769417/5769417-hd_1080_1920_30fps.mp4 (Leeloo The First, 12 s)
+- chicken breast prep: https://videos.pexels.com/video-files/6107304/6107304-hd_1080_1920_30fps.mp4 (alleksana, 12 s)
+- chickens at market stall: https://videos.pexels.com/video-files/36024351/15276921_1080_1920_24fps.mp4 (Airam Dato-on, 11 s)

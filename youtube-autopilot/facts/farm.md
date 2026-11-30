@@ -10,7 +10,7 @@ Picked from the Nov 23 competition scan (YouTube Shorts from the last 6 months, 
 | How much does it cost to own a horse per month? | 6.6K | 2.5M | (next) BLOCKED Nov 28: extension sites unreachable from this environment |
 | How much do farmers actually make? | 5.0K | 4.3M | posted: p8coaFoyghQ, #33, live Nov 27 6 PM CT (ERS farm income forecast) |
 | Why are eggs so expensive? / price of eggs | 3.6K | 4.4M | posted: AMeLGMipCvc, #30, live Nov 25 6 PM CT ("Are Egg Prices Going Down?") |
-| How much does it cost to raise chickens? | 940 | 1.1M | (next) |
+| How much does it cost to raise chickens? | 940 | 1.1M | (next) (chicken retail prices posted as #40; raising costs still need an extension source) |
 | How much does a beehive cost? | 320 | 8.1M | (next) |
 | How much does a pig cost? | 290 | 50K | later |
 
@@ -40,6 +40,15 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - ERS: "Farm-level vegetable prices, like farm-level fruit prices, can undergo large swings based on weather, production, seasonality, and other factors." (general statement, not a stated cause of this year's rise)
 - Retail fresh vegetables: **+2.2% Sept→Oct 2026**; forecast **+6.5% in 2026** (interval 5.9–7.1). (The page's year-over-year retail line reads "5.0 percent higher in October 2026 than in September 2025"; that mismatch makes it unusable, so it is not used.)
 - posted: 1y2MBTq10D8, #36, live Nov 28 6 PM CT ("Why Are Vegetable Prices Going Up?")
+
+### Chicken & retail meat prices (BLS via USDA ERS Meat Price Spreads, retail prices CSV, October 2026)
+Source: https://www.ers.usda.gov/data-products/meat-price-spreads ("Retail prices for beef, pork, poultry cuts, eggs and dairy products" CSV, fetched Nov 30, 2026). The Oct 2025 values are NA in the file, so compare against Sept 2025.
+- Chicken boneless breast: **$4.099/lb** (Sept 2026 $4.203; Sept 2025 $4.172)
+- Whole fresh chicken: **$2.026/lb** (Sept 2025 $2.061) · Bone-in legs: **$1.747/lb** (Sept 2025 $1.796)
+- Retail broiler composite **241.8¢/lb** vs wholesale broiler composite **92.1¢/lb** (Oct 2025: 244.5 / 83.8); wholesale-to-retail spread 149.7¢ (ERS)
+- For comparison (same file, Oct 2026): sirloin steak $13.848/lb, ground beef $6.755, bacon $6.686, Grade A large eggs $2.32/dozen (wholesale $0.672 vs $1.707 a year earlier), whole milk $4.101/gal
+- ERS Food Price Outlook (11/24/2026): poultry prices forecast +1.2% in 2026; beef and veal +9.0%.
+- posted: 04nsfXkaaLs, #40, live Nov 30 6 PM CT ("How Much Is Chicken Per Pound?")
 
 ### Dairy / milk (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
 Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
