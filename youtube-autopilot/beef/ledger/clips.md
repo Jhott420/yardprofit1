@@ -38,3 +38,7 @@
 - raw chicken breasts: https://videos.pexels.com/video-files/5769417/5769417-hd_1080_1920_30fps.mp4 (Leeloo The First, 12 s)
 - chicken breast prep: https://videos.pexels.com/video-files/6107304/6107304-hd_1080_1920_30fps.mp4 (alleksana, 12 s)
 - chickens at market stall: https://videos.pexels.com/video-files/36024351/15276921_1080_1920_24fps.mp4 (Airam Dato-on, 11 s)
+- hogs in pen: https://videos.pexels.com/video-files/15863587/15863587-hd_1080_1920_50fps.mp4 (Don Jon, 19 s)
+- piglets playing: https://videos.pexels.com/video-files/32481848/13851129_1080_1920_30fps.mp4 (Zakhar Vozhdaienko, 13 s)
+- sliced bacon on pan: https://videos.pexels.com/video-files/6216462/6216462-hd_1080_1920_24fps.mp4 (Antonius Ferret, 8 s)
+- pork grilling close-up: https://videos.pexels.com/video-files/6003123/6003123-hd_1080_2048_25fps.mp4 (cottonbro, 24 s)

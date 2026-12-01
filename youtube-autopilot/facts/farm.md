@@ -50,6 +50,21 @@ Source: https://www.ers.usda.gov/data-products/meat-price-spreads ("Retail price
 - ERS Food Price Outlook (11/24/2026): poultry prices forecast +1.2% in 2026; beef and veal +9.0%.
 - posted: 04nsfXkaaLs, #40, live Nov 30 6 PM CT ("How Much Is Chicken Per Pound?")
 
+### Pork & hogs (USDA ERS Meat Price Spreads, pork values and spreads CSV + retail prices CSV, fetched Dec 1, 2026)
+Source: https://www.ers.usda.gov/data-products/meat-price-spreads (pork-values-and-spreads CSV; retail prices CSV, BLS). Oct 2025 is NA in the retail file, so compare with Sept 2025.
+| Item | Oct 2026 | Sept 2025 | 2025 annual |
+|---|---|---|---|
+| Pork retail value (¢/lb retail equiv.) | 485.5 | 508.0 | 494.7 |
+| Pork net farm value (¢) | 92.6 | 131.4 | 118.7 |
+| Farmers' share of pork retail value | **19.1%** | 25.9% | 24.0% |
+| Wholesale-to-retail spread share | 72.8% | 57.2% | 60.4% |
+| 51–52% lean hogs, live ($/cwt) | **55.69** | 75.34 | 68.38 |
+| Sliced bacon ($/lb, BLS) | 6.686 | 7.29 | |
+| Boneless pork chops ($/lb) | 4.518 | 4.748 | |
+| Boneless ham ($/lb) | 5.26 | 5.478 | |
+No cause is sourced for the hog price drop: don't state one. ERS FPO: retail pork forecast +0.9% in 2026.
+- posted: f6YzTi2imck, #42, live Dec 1 6 PM CT ("How Much of Your Pork Dollar Goes to the Farmer?")
+
 ### Dairy / milk (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
 Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
 - Farm-level milk: +10.8% Sept→Oct 2026, but −0.4% Oct 2026 vs Oct 2025; forecast **−5.3% in 2026** (interval −7.4 to −2.7).
