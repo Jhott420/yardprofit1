@@ -23,6 +23,20 @@ Notes:
 - "Farmers' share" covers everyone who raised the animal: the cow-calf rancher, any stocker, and the feedlot.
 - The packer share swings month to month. Say "about" and name the month.
 
+### October 2026 update (same ERS Choice beef CSV, fetched Dec 1, 2026)
+Source: https://www.ers.usda.gov/data-products/meat-price-spreads (choice-beef-values-and-spreads CSV)
+| Item | Oct 2026 | Sept 2026 | Oct 2025 |
+|---|---|---|---|
+| Choice retail value (¢/lb) | 994.9 | 994.4 | 1,011.3 |
+| Net farm value (¢/lb) | 493.8 | 490.7 | 535.1 |
+| Wholesale value | 554.8 | 561.6 | |
+| Wholesale-to-retail spread (¢) | 440.1 | 432.8 | 449.7 |
+| Farmers' share | 49.6% | 49.3% | 52.9% |
+| Farm-to-wholesale share | 6.1% | 7.1% | 2.6% |
+| 5-market fed steer ($/cwt) | 222.45 | 221.05 | 236.50 |
+| All-fresh retail value (¢/lb) | 943.9 | 946.8 | 936.4 |
+Oct-vs-Oct: net farm value −41.3¢ (−7.7%); retail −16.4¢ (−1.6%); steer −$14.05/cwt (−5.9%). No cause sourced: don't state one.
+
 ## Carcass and retail yield
 - **Average live vs dressed weight, federally inspected cattle, Jan–Sep 2026:** 1,460 lb live → 894 lb dressed (chilled carcass), so the carcass is about **61%** of live weight. Steers alone: 976 lb dressed. September 2026: 1,451 lb live → 890 lb dressed.
   Source: USDA ERS Livestock & Meat Domestic Data, "Meat statistics tables" → SlaughterWeights. https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data
@@ -134,6 +148,7 @@ I. ~~How Much Does It Cost to Raise a Cow?~~ (posted: yXqbUp0fi5I, #16) / all-in
 J. ~~How Much Is a Heifer Worth?~~ (posted: QsYhAo1KS2s, #17) / OKC Sept 2026: heifers 450–500 lb $381.35/cwt vs steers 500–550 lb $394.01
 Z2. How Much Does a Cow Weigh? (posted: ynFNy2qQu1o, #37, live Nov 29 6 PM CT) / FI avg 1,460 lb live → 894 lb carcass (61%), steers 976 lb, ÷2.40 ≈ 600 lb retail (all on this sheet)
 Z3. How Much Does It Cost to Put Weight on a Steer? (posted: s_2BA4zar34, #39, live Nov 30 6 PM CT) / ERS simulator cost of gain $99.42/cwt, feed $63.23/cwt, feeder $2,830.88 = 88% of $3,209.03
+Z4. Why Didn't Beef Prices Drop When Cattle Prices Did? (posted: fbBXtWRuc2I, #41, live Dec 1 6 PM CT) / Oct-vs-Oct: farm value −41¢, retail −16¢, share 52.9→49.6%
 K. (next) How Much Hay Does a Cow Eat / Cost? / needs a sourced lb/day figure first (e.g., a university extension page) before use; hay $/ton is already on the sheet
 L. ~~How Much Beef Do You Get From a Cow?~~ (posted: _tVv1AWN6Xs, #18) / 1,451 lb ÷ 2.40 ≈ 605 lb retail × $9.944 (Choice retail value, Sept 2026) ≈ $6,000; steer ≈ $3,216 / 1,200 lb live → ~735 lb carcass → ~500 lb retail (ERS conversion factors, already on the sheet); with Sept 2026 retail ground beef $6.79/lb
 M. ~~How Much Is Steak Per Pound?~~ (posted: teHMbYCZe2k, #19, live Nov 15 6 PM CT) / BLS via ERS Sept 2026: sirloin $14.11, all steaks $12.69, round $9.84, chuck roast $9.19; ground beef $6.79
