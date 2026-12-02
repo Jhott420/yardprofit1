@@ -65,6 +65,15 @@ Source: https://www.ers.usda.gov/data-products/meat-price-spreads (pork-values-a
 No cause is sourced for the hog price drop: don't state one. ERS FPO: retail pork forecast +0.9% in 2026.
 - posted: f6YzTi2imck, #42, live Dec 1 6 PM CT ("How Much of Your Pork Dollar Goes to the Farmer?")
 
+### Sheep / lambs (USDA ERS livestock-prices.xlsx, Current sheet, fetched Dec 2, 2026)
+Source: https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data ("Livestock prices"; ERS calculations from NASS/AMS data)
+- National domestic slaughter lambs, Choice ($/cwt): Nov 2025 **223.335**; Aug 2026 **292.03**; Sep 284.36; Oct 281.31; Nov 2026 est. **277.75** (current-month estimate).
+- Nov 2026 vs Nov 2025: **+24.4%**; ≈ $2.78/lb live. Down about 5% from the August high.
+- For comparison, Nebraska fed steers (all grades), Nov 2026 est.: $217.50/cwt.
+- San Angelo ewes and feeder lambs: NA in this file. No per-head lamb weight is sourced, so don't give a per-head price.
+- Same file, hogs: producer-sold barrows and gilts, average net price $46.25/cwt (Nov 2026 est.) vs $63.53 (Nov 2025). Hay: alfalfa $208/ton, grass $143/ton (Sep 2026).
+- posted: eB0iAMfMmZM, #44, live Dec 2 6 PM CT ("How Much Is a Lamb Worth?")
+
 ### Dairy / milk (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
 Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
 - Farm-level milk: +10.8% Sept→Oct 2026, but −0.4% Oct 2026 vs Oct 2025; forecast **−5.3% in 2026** (interval −7.4 to −2.7).

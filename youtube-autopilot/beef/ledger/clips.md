@@ -42,3 +42,7 @@
 - piglets playing: https://videos.pexels.com/video-files/32481848/13851129_1080_1920_30fps.mp4 (Zakhar Vozhdaienko, 13 s)
 - sliced bacon on pan: https://videos.pexels.com/video-files/6216462/6216462-hd_1080_1920_24fps.mp4 (Antonius Ferret, 8 s)
 - pork grilling close-up: https://videos.pexels.com/video-files/6003123/6003123-hd_1080_2048_25fps.mp4 (cottonbro, 24 s)
+- sheep walking in field: https://videos.pexels.com/video-files/8487051/8487051-hd_1080_1920_25fps.mp4 (Vlada Karpovich, 10 s)
+- grazing sheep flock: https://videos.pexels.com/video-files/31200414/13327370_1080_1920_60fps.mp4 (Ali Akdemir, 12 s)
+- lambs in barn: https://videos.pexels.com/video-files/36936572/15647954_1080_1920_30fps.mp4 (Matthias Groeneveld, 19 s)
+- lambs in green pasture: https://videos.pexels.com/video-files/32136024/13701332_1080_1920_30fps.mp4 (joodz, 12 s)
