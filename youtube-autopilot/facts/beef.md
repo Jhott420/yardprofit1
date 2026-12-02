@@ -104,6 +104,18 @@ Per-head math, Sep 2026: 525 lb × $3.9401 ≈ $2,069; 775 lb × $3.4769 ≈ $2,
 Two-month swing, 500–550 lb steers: $454.77 (Jul) → $394.01 (Sep 2026) = −$60.76/cwt ≈ −$304 on a 500-lb calf; Oct 2026 estimate $432.25 (partial rebound). No cause sourced — do not state one.
 Lighter calves bring more per cwt (the price slide), because buyers pay for the weight gain still ahead.
 
+### Livestock prices update (ERS livestock-prices.xlsx, Current sheet, fetched Dec 2, 2026; Nov 2026 = current-month estimate "Nov-26/*")
+Source: https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data
+| Series ($/cwt) | Nov 2025 | Jul 2026 | Aug | Sep | Oct 2026 | Nov 2026 est. |
+|---|---|---|---|---|---|---|
+| OKC feeder steers 500–550 lb | 438.03 | 454.77 | 416.53 | 394.01 | 436.62 | **462.75** |
+| OKC feeder steers 600–650 lb | 372.01 | 422.86 | 395.72 | 372.43 | 373.49 | 391.25 |
+| OKC feeder steers 750–800 lb | 346.18 | 362.54 | 346.69 | 347.69 | 352.03 | 342.00 |
+| OKC feeder heifers 450–500 lb | 392.25 | 440.87 | 389.00 | 381.35 | 395.43 | 403.00 |
+| OKC feeder heifers 700–750 lb | 307.78 | 331.40 | 331.22 | 329.59 | 334.35 | 318.00 |
+| Nebraska direct slaughter steers, all grades | 220.29 | 244.13 | 228.73 | 221.67 | 223.60 | 217.50 |
+Per head (525 lb steer calf): Sep 2026 ≈ $2,069 → Nov 2026 est. ≈ $2,429 (+$360, +17.4%); Nov 2025 ≈ $2,300. The final Oct value (436.62) replaced the earlier estimate of 432.25. No cause is sourced: don't state one.
+
 ## Queue (title / hook)
 1. ~~How Much Is One Cow Really Worth?~~ (posted: -XgeGsGDQQk, vidIQ video)
 2. ~~Farmers Don't Keep All That Beef Money~~ (posted: a29wONq7hZM)
@@ -149,6 +161,7 @@ J. ~~How Much Is a Heifer Worth?~~ (posted: QsYhAo1KS2s, #17) / OKC Sept 2026: h
 Z2. How Much Does a Cow Weigh? (posted: ynFNy2qQu1o, #37, live Nov 29 6 PM CT) / FI avg 1,460 lb live → 894 lb carcass (61%), steers 976 lb, ÷2.40 ≈ 600 lb retail (all on this sheet)
 Z3. How Much Does It Cost to Put Weight on a Steer? (posted: s_2BA4zar34, #39, live Nov 30 6 PM CT) / ERS simulator cost of gain $99.42/cwt, feed $63.23/cwt, feeder $2,830.88 = 88% of $3,209.03
 Z4. Why Didn't Beef Prices Drop When Cattle Prices Did? (posted: fbBXtWRuc2I, #41, live Dec 1 6 PM CT) / Oct-vs-Oct: farm value −41¢, retail −16¢, share 52.9→49.6%
+Z5. How Much Is a Calf Worth Right Now? (posted: IPJci9UA3ss, #43, live Dec 2 6 PM CT) / 525-lb steer calf $2,069 (Sep) → ≈$2,429 (Nov est.), fed steers $217.50
 K. (next) How Much Hay Does a Cow Eat / Cost? / needs a sourced lb/day figure first (e.g., a university extension page) before use; hay $/ton is already on the sheet
 L. ~~How Much Beef Do You Get From a Cow?~~ (posted: _tVv1AWN6Xs, #18) / 1,451 lb ÷ 2.40 ≈ 605 lb retail × $9.944 (Choice retail value, Sept 2026) ≈ $6,000; steer ≈ $3,216 / 1,200 lb live → ~735 lb carcass → ~500 lb retail (ERS conversion factors, already on the sheet); with Sept 2026 retail ground beef $6.79/lb
 M. ~~How Much Is Steak Per Pound?~~ (posted: teHMbYCZe2k, #19, live Nov 15 6 PM CT) / BLS via ERS Sept 2026: sirloin $14.11, all steaks $12.69, round $9.84, chuck roast $9.19; ground beef $6.79
