@@ -74,6 +74,15 @@ Source: https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data 
 - Same file, hogs: producer-sold barrows and gilts, average net price $46.25/cwt (Nov 2026 est.) vs $63.53 (Nov 2025). Hay: alfalfa $208/ton, grass $143/ton (Sep 2026).
 - posted: eB0iAMfMmZM, #44, live Dec 2 6 PM CT ("How Much Is a Lamb Worth?")
 
+### Hay (USDA ERS livestock-prices.xlsx, Current sheet, fetched Dec 2, 2026; data from USDA NASS)
+Source: https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data
+| $/ton, U.S. average | Sep 2025 | May 2026 | Jun | Jul | Aug | Sep 2026 |
+|---|---|---|---|---|---|---|
+| Alfalfa hay | 172 | 195 | 198 | 203 | 206 | **208** |
+| Grass hay | 137 | 142 | 141 | 143 | 152 | **143** |
+Sep vs Sep: alfalfa +20.9%, grass +4.4%. Per lb: alfalfa ≈ 10.4¢, grass ≈ 7.2¢. Alfalfa rose every month from May to Sep 2026. No bale weight is sourced, so give no price per bale.
+- posted: YdJC5BISk7s, #46, live Dec 3 6 PM CT ("How Much Does Hay Cost Right Now?")
+
 ### Dairy / milk (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
 Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
 - Farm-level milk: +10.8% Sept→Oct 2026, but −0.4% Oct 2026 vs Oct 2025; forecast **−5.3% in 2026** (interval −7.4 to −2.7).

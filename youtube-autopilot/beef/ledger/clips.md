@@ -46,3 +46,6 @@
 - grazing sheep flock: https://videos.pexels.com/video-files/31200414/13327370_1080_1920_60fps.mp4 (Ali Akdemir, 12 s)
 - lambs in barn: https://videos.pexels.com/video-files/36936572/15647954_1080_1920_30fps.mp4 (Matthias Groeneveld, 19 s)
 - lambs in green pasture: https://videos.pexels.com/video-files/32136024/13701332_1080_1920_30fps.mp4 (joodz, 12 s)
+- horses eating alfalfa: https://videos.pexels.com/video-files/15615394/15615394-hd_1080_1920_24fps.mp4 (Dmitry Marchenkov, 15 s)
+- hay harvest aerial, sunset: https://videos.pexels.com/video-files/39347984/16748237_1080_1920_30fps.mp4 (Mahmut Yılmaz, 17 s)
+- horse eating: https://videos.pexels.com/video-files/7881187/7881187-hd_1080_1920_24fps.mp4 (Barbara Olsen, 10 s)
