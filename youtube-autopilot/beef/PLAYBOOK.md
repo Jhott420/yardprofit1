@@ -98,3 +98,6 @@ Live views by Nov 29. Analytics runs through Nov 26: 14K of 15K views came from 
 - **Long video #1** (5:11): 228 views, 37% average view. Long videos aren't drawing from the Shorts feed yet; keep them weekly but cheap.
 - **Caption-check trick (Nov 30, #40):** vidIQ hides a caption phrase when its number also appears in a label. Say the number differently from the label (e.g. "four dollars and ten cents" vs "$4.10/LB", or "two forty-two" vs "$2.42/LB") and the captions stay visible, so every spoken number can be checked.
 - **New source:** ERS Meat Price Spreads retail-price CSV (/media/5024/...csv) has BLS prices through Oct 2026 for chicken, pork, bacon, eggs (retail and wholesale), milk and cheese. Good for non-cattle Shorts.
+
+## Views check (Dec 3)
+56 subs, 30,435 views. Daily views fell from about 2,400 (Nov 23–25) to about 750–850 (Nov 29–30; Analytics lags). New Shorts since Nov 29 are slower in their first 1–3 days: cow weight 1,011 (the best), beef-vs-cattle gap 455, chicken 411, pork dollar 351, calf worth now 277, cost of gain 251, lamb 115 (first day), eggs retry 104. The older winners keep climbing slowly (feeder calf 2,937, beef dollar 1,497). There's no clear cause yet, so no rule change. Recheck on Dec 7: if "how much does X weigh/cost" questions keep leading, favor them over price-spread angles.
