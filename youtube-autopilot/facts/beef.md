@@ -163,6 +163,7 @@ Z3. How Much Does It Cost to Put Weight on a Steer? (posted: s_2BA4zar34, #39, l
 Z4. Why Didn't Beef Prices Drop When Cattle Prices Did? (posted: fbBXtWRuc2I, #41, live Dec 1 6 PM CT) / Oct-vs-Oct: farm value −41¢, retail −16¢, share 52.9→49.6%
 Z5. How Much Is a Calf Worth Right Now? (posted: IPJci9UA3ss, #43, live Dec 2 6 PM CT) / 525-lb steer calf $2,069 (Sep) → ≈$2,429 (Nov est.), fed steers $217.50
 Z6. How Much Does a Heifer Cost Right Now? (posted: 3LiILpHoplE, #45, live Dec 3 6 PM CT) / Nov 2026 est.: 450–500 lb heifers $403/cwt (475 lb ≈ $1,914), 700–750 lb $318 (725 lb ≈ $2,306); steers 500–550 $462.75 (+$59.75/cwt)
+Z7. How Much Is a 750-Pound Steer Worth? (posted: QxvI3NdrODQ, #47, live Dec 4 6 PM CT) / Nov 2026 est.: 750–800 lb $342/cwt (775 lb ≈ $2,650; Oct $352.03), 600–650 lb $391.25 (625 lb ≈ $2,445); the heavy steer is worth ≈ $205 more for 150 lb more
 K. (next) How Much Hay Does a Cow Eat / Cost? / needs a sourced lb/day figure first (e.g., a university extension page) before use; hay $/ton is already on the sheet
 L. ~~How Much Beef Do You Get From a Cow?~~ (posted: _tVv1AWN6Xs, #18) / 1,451 lb ÷ 2.40 ≈ 605 lb retail × $9.944 (Choice retail value, Sept 2026) ≈ $6,000; steer ≈ $3,216 / 1,200 lb live → ~735 lb carcass → ~500 lb retail (ERS conversion factors, already on the sheet); with Sept 2026 retail ground beef $6.79/lb
 M. ~~How Much Is Steak Per Pound?~~ (posted: teHMbYCZe2k, #19, live Nov 15 6 PM CT) / BLS via ERS Sept 2026: sirloin $14.11, all steaks $12.69, round $9.84, chuck roast $9.19; ground beef $6.79
