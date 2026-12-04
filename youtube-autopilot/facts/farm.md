@@ -86,6 +86,8 @@ Sep vs Sep: alfalfa +20.9%, grass +4.4%. Per lb: alfalfa ≈ 10.4¢, grass ≈ 7
 ### Dairy / milk (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026)
 Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
 - Farm-level milk: +10.8% Sept→Oct 2026, but −0.4% Oct 2026 vs Oct 2025; forecast **−5.3% in 2026** (interval −7.4 to −2.7).
+- Retail whole milk, fortified, $/gallon (BLS via ERS retail-prices CSV, Meat Price Spreads page, fetched Nov 30, 2026): Oct 2026 **4.101**; Sep 4.106; Jun 2026 peak **4.317**; Sep 2025 **4.129** (Oct 2025 NA). Cheddar cheese, natural: $6.127/lb (Oct 2026). Source: https://www.ers.usda.gov/data-products/meat-price-spreads
+- posted: VTUc2BB5Zn4, #48, live Dec 4 6 PM CT ("How Much Is a Gallon of Milk Right Now?")
 - Retail dairy: +0.6% Sept→Oct 2026; forecast −0.1% in 2026 (interval −0.4 to +0.1).
 - ERS: USDA projects milk production up in 2026 over 2025, driven by a larger dairy herd and more milk per cow; higher milk output is expected to put downward pressure on cheese and butter prices despite strong domestic and export demand.
 - posted: CYpw57lHTWc, #32, live Nov 26 6 PM CT ("Are Milk Prices Going Down?")
