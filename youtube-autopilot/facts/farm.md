@@ -64,6 +64,7 @@ Source: https://www.ers.usda.gov/data-products/meat-price-spreads (pork-values-a
 | Boneless ham ($/lb) | 5.26 | 5.478 | |
 No cause is sourced for the hog price drop: don't state one. ERS FPO: retail pork forecast +0.9% in 2026.
 - posted: f6YzTi2imck, #42, live Dec 1 6 PM CT ("How Much of Your Pork Dollar Goes to the Farmer?")
+- posted (retail angle): G4w_XiD63fw, #50, live Dec 5 6 PM CT ("How Much Is Bacon Per Pound Right Now?"); uses bacon 6.686 vs 7.29 (−60¢), boneless chops 4.518, boneless ham 5.26, plus ground beef 6.755 from facts/beef.md
 
 ### Sheep / lambs (USDA ERS livestock-prices.xlsx, Current sheet, fetched Dec 2, 2026)
 Source: https://www.ers.usda.gov/data-products/livestock-and-meat-domestic-data ("Livestock prices"; ERS calculations from NASS/AMS data)
