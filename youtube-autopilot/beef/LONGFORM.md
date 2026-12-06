@@ -47,3 +47,8 @@ Never use a number that isn't in facts/beef.md or facts/farm.md with its source 
 7. **Record:** write beef/ledger/long-NN-slug.md (script, chapters, sources, credits used, link), then commit and push.
 
 Budget (from Nov 23, with ElevenLabs voice): compose about 80 + b-roll about 10 + title scores about 15 ≈ 105 vidIQ credits. Skip and tell the user if the balance is under 150 (to keep the daily Shorts going).
+
+## Notes from long #3 (Dec 6)
+- Topics done: #1 (long-01), #2 (long-02), #3 (long-03, as "Why Is Beef So Expensive?"). Next: #4 or #5 (both need new sources first).
+- With vidIQ voice, use one `scriptLines` job (one line per part). Pass each line's audioUrl to compose: vidIQ then does NOT caption, so build word timings with beef/ledger/long-03-words.py and run farm/captions.py (as for ElevenLabs audio).
+- beef/ledger/long-03-mk3.py builds a whole part from a short spec of [time, clip pool, label] rows and keeps every trim inside its clip.
