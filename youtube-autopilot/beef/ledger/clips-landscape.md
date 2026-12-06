@@ -11,3 +11,11 @@ New Nov 29 (long #2):
 - N1 32530400/13872690_1920_1080_30fps (cattle feeding farmyard, 19 s, Sururi Ballıdağ) · N2 17471974/17471974-hd_1920_1080_30fps (cows in pen, 13 s) · N3 27535375/12162261_1920_1080_30fps (cows eating hay in barn, 11 s, David C Murray)
 - N4 37957191/16105990_1920_1080_30fps (aerial, tractor feeding; 33 s, Sandin Redzo) · N5 34289803/14526886_1920_1080_25fps (grazing cows, 30 s, Wayne Speedy) · N6 4196229/4196229-hd_1920_1080_24fps (cow mouth chewing, 33 s, Kelly)
 - N7 20523603/20523603-hd_1920_1080_25fps (bulls/cattle on dry range, 35 s, Ammad Rasool) · N8 11265861/11265861-hd_1920_1080_25fps (cows close-up, 14 s, Özgür Sürmeli) · N9 37496657/15885375_1920_1080_60fps (white cattle corral, 8 s, Melquizedeque Almeida)
+New Dec 6 (long #3; codes match mk3.py in the scratchpad, lengths known):
+- B1 37432153/15853770_1920_1080_25fps (butcher at market, 8 s) · B2 37447697/15860177_1920_1080_60fps (outdoor butcher, 15 s) · B3 40652552/17368032_1920_1080_24fps (wrapping meat cuts, 7 s) · B4 7199576/7199576-hd_1920_1080_25fps (butcher shop, 9 s)
+- S1 39238831/16698708_1920_1080_25fps (supermarket walk, 102 s) · S2 39221952/16690553_1920_1080_25fps (aisle, 13 s) · S3 39238830/16698700_1920_1080_25fps (cart POV, 77 s) · S4 4121743/4121743-hd_1920_1080_25fps (couple at meat case, 28 s)
+- K1 17899033/17899033-hd_1920_1080_24fps (semi truck, 10 s) · K2 40549459/17325736_1920_1080_60fps (trucks on highway, 22 s) · K3 7183495/7183495-hd_2048_1080_24fps (aerial highway, 13 s)
+- P1 13693035/13693035-hd_1920_1080_25fps (pigs, 37 s) · P2 13693034/13693034-hd_1920_1080_25fps (pigsty, 44 s) · P3 40136309/17138488_1920_1080_30fps (piglets, 11 s)
+- G1 14456616/14456616-hd_1920_1080_24fps (barbecue, 60 s) · G2 31795457/13545222_1920_1080_24fps (grilling beef, 14 s) · G3 1231765/1231765-hd_1920_1080_30fps (8 s) · G4 3209830/3209830-hd_1920_1080_25fps (charcoal steak, 11 s)
+- Q1 39703635/16926877_1920_1080_50fps (poultry barn, 12 s) · Q2 34381836/14565434_1920_1080_60fps (broilers feeding, 20 s) · A1 30645146/13116326_1920_1080_60fps (aerial hay bales, 17 s)
+- Note: H3 4196251 includes a blue gate/wall shot, not cattle; avoid it for cattle lines.
