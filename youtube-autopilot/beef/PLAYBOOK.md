@@ -101,3 +101,11 @@ Live views by Nov 29. Analytics runs through Nov 26: 14K of 15K views came from 
 
 ## Views check (Dec 3)
 56 subs, 30,435 views. Daily views fell from about 2,400 (Nov 23–25) to about 750–850 (Nov 29–30; Analytics lags). New Shorts since Nov 29 are slower in their first 1–3 days: cow weight 1,011 (the best), beef-vs-cattle gap 455, chicken 411, pork dollar 351, calf worth now 277, cost of gain 251, lamb 115 (first day), eggs retry 104. The older winners keep climbing slowly (feeder calf 2,937, beef dollar 1,497). There's no clear cause yet, so no rule change. Recheck on Dec 7: if "how much does X weigh/cost" questions keep leading, favor them over price-spread angles.
+
+## Views check (Dec 7)
+59 subs, 33,243 views. Analytics runs through Dec 4: daily views kept sliding (1,385 Dec 1 → 220 Dec 4); 15.0K of 16.3K views since Nov 22 came from the Shorts feed. Live counts on the newest Shorts:
+- **Retail "how much is X per pound" Shorts lead:** cheese 1,070 in its first day (#52), chicken 433, bacon 412, hay cost 273, chuck roast 159.
+- **Repeat cattle price-per-head Shorts have stalled:** calf worth now 225, 750-lb steer 116, cow worth per lb 71 (same 6 PM slot as cheese), heifer cost 78. Earlier versions of these questions (feeder calf 2,946, heifer worth 1,435) already rank, so new takes compete with our own videos.
+- **Change:** the cattle slot should stop re-asking calf/steer/heifer/cow worth. Use cattle questions the channel hasn't covered yet (retail beef cuts per pound did fine; also weight, feed, butchering, yield). Keep the non-cattle slot on retail per-pound prices from the ERS CSV until the animal sources unblock.
+- Both daily Shorts go live at the same 6 PM slot, so they split the first-hour push; not changed yet, recheck Dec 11.
+- Long #3 (-dLXCkDCz58) had 2 views at check time (published today).
