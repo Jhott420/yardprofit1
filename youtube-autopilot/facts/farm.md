@@ -65,6 +65,8 @@ Source: https://www.ers.usda.gov/data-products/meat-price-spreads (pork-values-a
 No cause is sourced for the hog price drop: don't state one. ERS FPO: retail pork forecast +0.9% in 2026.
 - Ham, retail $/lb (BLS via ERS retail-prices CSV, same source, fetched Nov 30, 2026): boneless (not canned): Oct 2026 **5.26**, Sep 2026 **5.45** (−19¢ in a month), Jan 2026 5.50, Dec 2025 **5.356**, Sep 2025 5.478, Oct 2024 **5.67**. All ham (not canned or sliced, incl. bone-in): Oct 2026 **4.303**, Dec 2025 4.309, Oct 2024 4.66.
 - posted (ham): t9AJerKA1jQ, #54, live Dec 7 6 PM CT ("How Much Is Ham Per Pound?")
+- Pork chops, retail $/lb (BLS via ERS retail-prices CSV, same source, fetched Nov 30, 2026): boneless Oct 2026 **4.518**, Sep 2025 **4.748** (−23¢), Oct 2024 4.585; all pork chops Oct 2026 **4.176**, Sep 2025 4.349, Oct 2024 4.273; center-cut bone-in NA for Jun–Oct 2026 (last: Jan 2026 4.453). Round steak for comparison: $10.113 (facts/beef.md Z11).
+- posted (pork chops): 1tqH9ZiI9kA, #56, live Dec 8 6 PM CT ("How Much Are Pork Chops Per Pound?")
 - posted: f6YzTi2imck, #42, live Dec 1 6 PM CT ("How Much of Your Pork Dollar Goes to the Farmer?")
 - posted (retail angle): G4w_XiD63fw, #50, live Dec 5 6 PM CT ("How Much Is Bacon Per Pound Right Now?"); uses bacon 6.686 vs 7.29 (−60¢), boneless chops 4.518, boneless ham 5.26, plus ground beef 6.755 from facts/beef.md
 
