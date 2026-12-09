@@ -96,6 +96,8 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - Retail dairy: +0.6% Sept→Oct 2026; forecast −0.1% in 2026 (interval −0.4 to +0.1).
 - ERS: USDA projects milk production up in 2026 over 2025, driven by a larger dairy herd and more milk per cow; higher milk output is expected to put downward pressure on cheese and butter prices despite strong domestic and export demand.
 - Cheese, retail $/lb (BLS via ERS retail-prices CSV, https://www.ers.usda.gov/data-products/meat-price-spreads, fetched Nov 30, 2026; Oct 2025 NA, so compare with Sept 2025): Cheddar, natural: Oct 2026 **6.127**; Sep 2026 6.133 (2026 high); May 2026 low 5.685; Jan 2026 5.982; Sep 2025 **6.049**; Oct 2024 **5.844**. American processed: Oct 2026 **4.705**; Sep 2025 **4.925**; Oct 2024 5.059. Ice cream, prepackaged, $/half gallon: Oct 2026 6.032; Sep 2025 6.396.
+- Ice cream, prepackaged, retail $/half gallon (BLS via ERS retail-prices CSV, https://www.ers.usda.gov/data-products/meat-price-spreads, fetched Dec 9, 2026; Oct 2025 NA, so compare with Sept 2025): Oct 2026 **6.032**; Sep 2026 5.931; Jul 2026 5.836 (low in file, Oct 2024–Oct 2026); Aug 2025 6.505 (high in file); Sep 2025 **6.396**; Oct 2024 6.295. Math (ours): −5.7% vs Sep 2025; ×2 = $12.06/gallon vs whole milk $4.101/gal Oct 2026 = 2.94×.
+- posted (ice cream): 06Jc5GgeFts, #58, live Dec 9 6 PM CT ("How Much Is Ice Cream Right Now?")
 - posted (cheese): si9rNnmzT7M, #52, live Dec 6 6 PM CT ("How Much Is Cheese Per Pound?")
 - posted: CYpw57lHTWc, #32, live Nov 26 6 PM CT ("Are Milk Prices Going Down?")
 
