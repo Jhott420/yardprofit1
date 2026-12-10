@@ -109,6 +109,8 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - Retail egg prices rose 32.2% (2022), 1.4% (2023), 8.5% (2024), **21.9% (2025)**.
 - Cause, as ERS states it: the HPAI (bird flu) outbreak that began in 2022 raised egg prices by reducing egg-layer flocks and egg production. USDA projects higher egg production in 2026 than 2025, and replacement pullets have been sufficient in 2026.
 - Farm-level egg prices: −7.8% Sept→Oct 2026; **−74.4% Oct 2026 vs Oct 2025**; forecast **−81.9% in 2026** (interval −83.0 to −79.8). Farm-level eggs rose 163.1% (2022), fell 28.3% (2023), rose 43.1% (2024) and 31.6% (2025).
+- Eggs, Grade A large, $/dozen (BLS retail + wholesale, via ERS retail-prices CSV, https://www.ers.usda.gov/data-products/meat-price-spreads, fetched Dec 10, 2026): retail Oct 2026 **2.32**; peak in file **6.227 (Mar 2025)**; Sep 2025 3.488; Oct 2024 3.37. Wholesale Oct 2026 **0.672**; peak **8.222 (Feb 2025)**; Sep 2025 2.312; Oct 2024 2.723. ERS retail-minus-wholesale Oct 2026 1.648 (Oct 2024 0.647). Math (ours): retail −62.7% from peak; wholesale −91.8% from peak; wholesale/retail = 29.0% (Oct 2026) vs 80.8% (Oct 2024).
+- posted (retail vs wholesale per dozen): pJq2NzpuH30, #60, live Dec 10 6 PM CT ("How Much Is a Dozen Eggs Right Now?")
 - posted (farm-level angle): fMNal5kFVVQ, #38, live Nov 29 6 PM CT ("Why Are Egg Prices Dropping So Fast?")
 - Don't use the line "20.6 percent lower in October 2026 than in September 2025" (the months don't match, so it's probably a typo on the page).
 
