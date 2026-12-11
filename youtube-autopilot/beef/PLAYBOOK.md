@@ -109,3 +109,10 @@ Live views by Nov 29. Analytics runs through Nov 26: 14K of 15K views came from 
 - **Change:** the cattle slot should stop re-asking calf/steer/heifer/cow worth. Use cattle questions the channel hasn't covered yet (retail beef cuts per pound did fine; also weight, feed, butchering, yield). Keep the non-cattle slot on retail per-pound prices from the ERS CSV until the animal sources unblock.
 - Both daily Shorts go live at the same 6 PM slot, so they split the first-hour push; not changed yet, recheck Dec 11.
 - Long #3 (-dLXCkDCz58) had 2 views at check time (published today).
+
+## Views check (Dec 11)
+- 63 subs, ~35.5K lifetime views. Analytics runs to Dec 8: daily views 218 (Dec 4) → 661 / 1,289 / 1,625 (Dec 5–7) → 618 (Dec 8). Shorts feed ≈ 90% of views; YouTube search ≈ 5%.
+- The Dec 7 change is working: new cattle angles beat the stalled worth re-asks (137–239 views). How Many Cows Are in the US? 981 views (73% avg viewed), What Does USDA Choice Beef Mean? 421 in its first day, Round Steak 411. Keep the cattle slot on new angles (grades, herd, cuts, weight, yield) and away from worth/price-per-head repeats.
+- Retail per-pound Shorts are still the best non-cattle format (cheese 1,076, ham 891, pork chops 546). Day-one starts vary a lot (ice cream 93, eggs 25, steer gain 26), so judge after 3+ days.
+- The two Shorts at 6 PM don't clearly split views (Dec 8: 981 + 891; Dec 9: 411 + 546), so keep both slots as they are.
+- Production: since Dec 10, vidIQ compose sometimes returns no captions even with a vidIQ voiceover (the response has no "Captions will be drawn" note). Always check the contact sheet. If captions are missing, run farm/mkwords.py (align.py sentence starts + silencedetect) → farm/captions.py and upload out.mp4. 0 credits.
