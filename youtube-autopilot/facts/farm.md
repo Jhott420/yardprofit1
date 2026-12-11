@@ -116,3 +116,9 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 
 ## Source access (Nov 23)
 From this cloud environment, the primary goat-price sources are blocked by the network proxy: www.ams.usda.gov (San Angelo AMS_2014, Missouri AMS_1833), mymarketnews.ams.usda.gov, esmis.nal.usda.gov and sanangelo.tamu.edu. The web-fetch agent and curl both fail. Secondary sites (e.g. salebarnreport.com, livestockweekly.com) repost USDA numbers, but they don't meet the sourcing rule. **www.ers.usda.gov IS reachable.** Its Food Price Outlook (https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings, updated monthly, around the 24th) covers eggs, beef, pork, poultry, dairy and farm-level prices, which makes it a good source for new topics. Until the user allows those hosts, the 3:56 PM run uses an ERS-sourced topic or a cattle topic with numbers already on facts/beef.md. The goat, horse and other rows need the same kind of sources.
+
+### Two-year meat price change, Oct 2024 → Oct 2026 (BLS retail via ERS retail-prices CSV, https://www.ers.usda.gov/data-products/meat-price-spreads, fetched Nov 30, 2026; percent math ours)
+- Beef: chuck roast Choice boneless 7.301 → 9.083 (+24.4%); round steak Choice 8.154 → 10.113 (+24.0%); ground beef 5.588 → 6.755 (+20.9%); sirloin Choice boneless 11.497 → 13.848 (+20.4%); all steaks 10.565 → 12.845 (+21.6%).
+- Pork: bacon sliced 6.869 → 6.686 (−2.7%); all pork chops 4.273 → 4.176 (−2.3%); ham boneless 5.67 → 5.26 (−7.2%); all ham 4.66 → 4.303 (−7.7%).
+- Chicken: boneless breast 4.037 → 4.099 (+1.5%); bone-in legs 1.83 → 1.747 (−4.5%); whole 1.987 → 2.026 (+2.0%).
+- posted: TSBJxvY4g1E, #62, live Dec 11 6 PM CT ("Which Meat Prices Went Up the Most?")
