@@ -122,3 +122,11 @@ From this cloud environment, the primary goat-price sources are blocked by the n
 - Pork: bacon sliced 6.869 → 6.686 (−2.7%); all pork chops 4.273 → 4.176 (−2.3%); ham boneless 5.67 → 5.26 (−7.2%); all ham 4.66 → 4.303 (−7.7%).
 - Chicken: boneless breast 4.037 → 4.099 (+1.5%); bone-in legs 1.83 → 1.747 (−4.5%); whole 1.987 → 2.026 (+2.0%).
 - posted: TSBJxvY4g1E, #62, live Dec 11 6 PM CT ("Which Meat Prices Went Up the Most?")
+
+### Fresh fruit (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026, fetched Dec 12, 2026)
+Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
+- Retail fresh fruit: +0.1% Sept→Oct 2026; **+5.1% Oct 2026 vs Sept 2025**; forecast **+2.8% in 2026** (interval 2.3 to 3.3).
+- Farm-level fruit: −2.6% Sept→Oct 2026; **−1.7% Oct 2026 vs Oct 2025**; forecast **−2.6% in 2026** (interval −4.6 to −0.4). ERS: farm-level fruit prices can rise and fall month to month based on weather, production, seasonality and other factors.
+- All food-at-home: forecast +2.4% in 2026 (2.6%/yr average 2006–2025). Fresh fruits are among 7 categories forecast to grow faster than their 20-year average.
+- posted: VuL6lmxLAG4, #64, live Dec 12 6 PM CT ("Are Fruit Prices Going Up?")
+- Also on the page (unused): sugar & sweets +5.9% Oct 2026 vs Sept 2025, forecast +6.5% in 2026 (mainly candy and chewing gum); nonalcoholic beverages +3.5%, forecast +4.2% (coffee rising faster).
