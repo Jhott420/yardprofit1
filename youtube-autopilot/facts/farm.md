@@ -130,3 +130,11 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - All food-at-home: forecast +2.4% in 2026 (2.6%/yr average 2006–2025). Fresh fruits are among 7 categories forecast to grow faster than their 20-year average.
 - posted: VuL6lmxLAG4, #64, live Dec 12 6 PM CT ("Are Fruit Prices Going Up?")
 - Also on the page (unused): sugar & sweets +5.9% Oct 2026 vs Sept 2025, forecast +6.5% in 2026 (mainly candy and chewing gum); nonalcoholic beverages +3.5%, forecast +4.2% (coffee rising faster).
+
+### Sugar & sweets / candy (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026, fetched Dec 13, 2026)
+Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
+- Sugar & sweets: +0.4% Sept→Oct 2026; **+5.9% Oct 2026 vs Sept 2025**; forecast **+6.5% in 2026** (interval 6.1 to 6.8).
+- ERS: "Prices have increased primarily for candy and chewing gum, a subcomponent of the CPI for sugars and sweets that includes most types of chocolate candy."
+- Compare: all food at home forecast +2.4% (2026). Math (ours): 6.5 / 2.4 ≈ 2.7×.
+- Nonalcoholic beverages: −0.3% Sept→Oct; +3.5% Oct 2026 vs Sept 2025; forecast +4.2%; coffee rising faster than other drinks.
+- posted: 0F1nssRvkuA, #66 ("Are Candy Prices Going Up? 🍫"), live Dec 13 6 PM CT
