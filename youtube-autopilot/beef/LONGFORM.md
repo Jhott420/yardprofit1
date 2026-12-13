@@ -52,3 +52,8 @@ Budget (from Nov 23, with ElevenLabs voice): compose about 80 + b-roll about 10 
 - Topics done: #1 (long-01), #2 (long-02), #3 (long-03, as "Why Is Beef So Expensive?"). Next: #4 or #5 (both need new sources first).
 - With vidIQ voice, use one `scriptLines` job (one line per part). Pass each line's audioUrl to compose: vidIQ then does NOT caption, so build word timings with beef/ledger/long-03-words.py and run farm/captions.py (as for ElevenLabs audio).
 - beef/ledger/long-03-mk3.py builds a whole part from a short spec of [time, clip pool, label] rows and keeps every trim inside its clip.
+
+## Notes from long #4 (Dec 13)
+- Done: "Grocery Prices 2026: What Went Up, What Went Down (USDA)" (2YbmNy7hOq4). It used only numbers already on file, so it needed no new sources. Topics #4 and #5 are still waiting on blocked sources.
+- vidIQ voiceover works as the long-form voice when ElevenLabs is low: use one scriptLines job with one line per part, pass each line's URL as the compose voiceover, and caption locally.
+- If a compose fails with asset_load_timeout, swap the clip it names and resubmit. The failed render is refunded.
