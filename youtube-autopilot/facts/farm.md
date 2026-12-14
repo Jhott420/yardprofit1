@@ -138,3 +138,10 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - Compare: all food at home forecast +2.4% (2026). Math (ours): 6.5 / 2.4 ≈ 2.7×.
 - Nonalcoholic beverages: −0.3% Sept→Oct; +3.5% Oct 2026 vs Sept 2025; forecast +4.2%; coffee rising faster than other drinks.
 - posted: 0F1nssRvkuA, #66 ("Are Candy Prices Going Up? 🍫"), live Dec 13 6 PM CT
+
+### Nonalcoholic beverages / drinks (USDA ERS Food Price Outlook, Summary Findings, updated 11/24/2026, fetched Dec 14, 2026)
+Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings
+- Nonalcoholic beverages: −0.3% Sept→Oct 2026; **+3.5% Oct 2026 vs Sept 2025**; forecast **+4.2% in 2026** (interval 3.9 to 4.5).
+- Includes carbonated and noncarbonated drinks plus coffee and tea. ERS: "Retail coffee prices have tended to increase faster than retail prices for other types of nonalcoholic beverages in 2026."
+- One of 7 food-at-home categories forecast to grow faster than its 20-year historical average in 2026. All food at home: +2.4% (2026), +1.9% (2027).
+- posted: WWowYBVI_Ro, #68 ("Are Drink Prices Going Up? 🥤"), live Dec 14 6 PM CT
