@@ -116,3 +116,10 @@ Live views by Nov 29. Analytics runs through Nov 26: 14K of 15K views came from 
 - Retail per-pound Shorts are still the best non-cattle format (cheese 1,076, ham 891, pork chops 546). Day-one starts vary a lot (ice cream 93, eggs 25, steer gain 26), so judge after 3+ days.
 - The two Shorts at 6 PM don't clearly split views (Dec 8: 981 + 891; Dec 9: 411 + 546), so keep both slots as they are.
 - Production: since Dec 10, vidIQ compose sometimes returns no captions even with a vidIQ voiceover (the response has no "Captions will be drawn" note). Always check the contact sheet. If captions are missing, run farm/mkwords.py (align.py sentence starts + silencedetect) → farm/captions.py and upload out.mp4. 0 credits.
+
+## Views check (Dec 15)
+68 subs (+1/day), 39,425 views. Daily views Dec 1–12 ranged 218–1,623 (Analytics lags 3 days); 28-day traffic is 92% Shorts feed (24,943), 5% search (1,361).
+- **Winners since the last check:** Does the US Import Beef? 1,092 in 2 days (77% viewed), USDA Choice 1,024, cheese 1,079, cows in US 985, ham 911. They still beat #24 ground beef (1,351) only slowly; nothing new has reached #23 (2,436) or the feeder calf (3,017).
+- **Stop eggs:** four egg Shorts have stalled (23, 106, 56 after 4 days, plus the 22-view Nov retry). Don't make another egg Short unless the user asks.
+- **Steer-growth angles are weak:** weight gain per day 31, time to raise a steer 207. Trade and grading questions (imports, Choice) do much better in the cattle slot.
+- Long videos still get almost no views (long #4: 2 views in a day; long #3: 6). Keep making them weekly as planned, but the Shorts are where the channel grows.
