@@ -145,3 +145,12 @@ Source: https://www.ers.usda.gov/data-products/food-price-outlook/summary-findin
 - Includes carbonated and noncarbonated drinks plus coffee and tea. ERS: "Retail coffee prices have tended to increase faster than retail prices for other types of nonalcoholic beverages in 2026."
 - One of 7 food-at-home categories forecast to grow faster than its 20-year historical average in 2026. All food at home: +2.4% (2026), +1.9% (2027).
 - posted: WWowYBVI_Ro, #68 ("Are Drink Prices Going Up? 🥤"), live Dec 14 6 PM CT
+
+### Restaurant vs grocery prices (food away from home)
+Source: USDA ERS Food Price Outlook, Summary Findings (https://www.ers.usda.gov/data-products/food-price-outlook/summary-findings, updated 11/24/2026), fetched Dec 15, 2026.
+- Food-away-from-home (restaurant and other foodservice) CPI +0.5% Sept → Oct 2026; food-at-home (grocery) CPI +0.3%.
+- 2006–2025 average: food away from home +3.5%/yr; food at home +2.6%/yr; all food +3.0%/yr.
+- 2026 forecast: food away from home +3.6% (interval 3.5–3.8); food at home +2.4% (2.2–2.6); all food +2.9% (2.7–3.1).
+- 2027 forecast: food away from home +3.6% (interval 1.6–5.5); all food +3.0%.
+- The page's year-over-year line compares Oct 2026 with Sept 2025 (+4.0% away, +2.2% at home); months don't match, so not used.
+- posted: Ii_UUJN-wRM, #70 ("Are Restaurant Prices Going Up? 🍔"), live Dec 15 6 PM CT
