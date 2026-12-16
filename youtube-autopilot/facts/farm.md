@@ -154,3 +154,12 @@ Source: USDA ERS Food Price Outlook, Summary Findings (https://www.ers.usda.gov/
 - 2027 forecast: food away from home +3.6% (interval 1.6–5.5); all food +3.0%.
 - The page's year-over-year line compares Oct 2026 with Sept 2025 (+4.0% away, +2.2% at home); months don't match, so not used.
 - posted: Ii_UUJN-wRM, #70 ("Are Restaurant Prices Going Up? 🍔"), live Dec 15 6 PM CT
+
+### Fish and seafood prices
+Source: USDA ERS Food Price Outlook data file "Changes in consumer price indexes, 2024 through 2027" (https://www.ers.usda.gov/media/6460/changes-in-consumer-price-indexes-2024-through-2027.csv, from https://www.ers.usda.gov/data-products/food-price-outlook, updated 11/24/2026), fetched Dec 16, 2026.
+- Fish and seafood CPI: Sept → Oct 2026 +0.1%; year-to-date avg 2026 vs avg 2025 +5.7%; annual 2024 −1.9%; annual 2025 +2.0%; 20-year historical average +3.0%/yr.
+- Forecast 2026: +6.0% (interval 5.6–6.4). Forecast 2027: +2.2% (interval −2.2 to 7.0). Relative importance 2.3.
+- Summary page: fish and seafood is one of 7 food-at-home categories forecast to grow faster than its 20-year average in 2026; all food at home forecast +2.4%.
+- The file's "September 2025 to October 2026" row (+7%) has mismatched months, so not used.
+- Fats and oils (same file, unused): 2026 YTD −0.9%, 2025 −0.8%, 20-yr avg 3.3%.
+- posted: 8FBcpFLvaUM, #72 ("Are Seafood Prices Going Up? 🐟"), live Dec 16 6 PM CT
